@@ -81,6 +81,7 @@ button at the top of this wiki page and add to the list below. Please include th
 number, type of problem, and a few words describing the topic.
 
 List of known practice problems and ABCD questions:
+* L02 slide 17 - ABCD question on Big-O runtime analysis.
 * L03 slide 22 - practice problems on loop invariants and selection/insertion sort.
 * L14 slide 11 - practice problems on implementing the Set ADT.
 * L14 slide 16 - ABCD question on the definition of a heap.
