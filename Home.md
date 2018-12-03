@@ -73,6 +73,71 @@
 * Understand the storage mechanism for heaps.
 * Be prepared to implement a heap's add, peek, and poll operations.
 
+###### L16
+* Understand inheritance in Java.
+* Know how to use and implement generic classes.
+* Know how to catch and throw exceptions.
+
+###### L17
+* Know the purpose, definition, and properties hash functions.
+* Know how to use a hash function to implement a hash table.
+* Know how to use modular arithmetic to construct a basic hash function on integers.
+* Know how to implement a HashSet using chaining for collision resolution.
+
+###### L18
+* Understand the purpose and operations of the Map ADT.
+* Know how to respond to large hash table load factors by resizing the array and rehashing.
+* Know how to avoid using LinkedList buckets using open addressing with linear or quadratic probing.
+* Understand the relationship between Java Object’s hashCode and equals methods.
+
+###### L19
+* Know the definition of a graph
+* Know the following graph terminology:
+  * node/vertex
+  * edge/arc
+  * directed/undirected
+  * adjacent
+  * (in/out-)degree
+  * path 
+  * cycle
+
+###### L20
+* Additional graph terminology:
+  * Tree (graph definition)
+  * Subgraph
+  * Planarity
+* Understand how to represent a graph using:
+  * adjacency list
+  * adjacency matrix
+* Be able to implement and analyze the runtime of simple graph operations on adjacency matrices and adjacency lists.
+* Know how to detect whether a directed graph is acyclic using Topological Sort
+
+###### L21
+* Understand and be able to implement graph traversal/search algorithms:
+  * Depth-first search
+  * Breadth-first search
+
+###### L22
+* Know what a weighted graph is.
+* Understand the intuition behind Dijkstra’s shortest paths algorithm.
+* Be able to execute Dijkstra’s algorithm manually on a graph.
+
+###### L23
+* Know how to implement Dijkstra efficiently (as in A4).
+* Know how to augment Dijkstra to keep backpointers in order to reconstruct the sequence of nodes in a shortest path.
+* Understand a proof that Dijkstra’s algorithm is correct.
+
+###### L24
+* Understand the definition of spanning tree
+* Understand the additive and subtractive
+approaches to finding spanning trees.
+* Understand the definition of a minimum spanning tree.
+
+###### L25
+* Understand the concept of a greedy algorithm, and recognize that only some problems can be solved optimally using a greedy strategy.
+* Be able to run Kruskal’s algorithm and Prim’s algorithm on a graph on paper.
+* Understand how to implement Prim’s algorithm using a priority queue of edges.
+
 
 ### ABCD Questions, Practice Problems, etc.
 This list is incomplete. If you encounter a practice problem that is not listed, contributions are
